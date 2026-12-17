@@ -1,5 +1,8 @@
 # terraform-aws-lab
 
+[![CI](https://github.com/cutterofstones/terraform-aws-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/cutterofstones/terraform-aws-lab/actions/workflows/ci.yml)
+
+
 Minimal **Terraform** lab: private versioned S3 bucket module (Sydney region default).
 
 Portfolio / learning only — not a production landing zone.
