@@ -3,6 +3,8 @@
 [![CI](https://github.com/cutterofstones/terraform-aws-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/cutterofstones/terraform-aws-lab/actions/workflows/ci.yml)
 
 
+**Why it matters:** show safe IaC defaults (private versioned S3) and `validate` in CI — prove the module before anyone applies.
+
 Minimal **Terraform** lab: private versioned S3 bucket module (Sydney region default).
 
 Portfolio / learning only — not a production landing zone.
