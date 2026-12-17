@@ -63,4 +63,4 @@ modules/s3_bucket/   # private bucket + public access block + versioning
 
 ## Author
 
-Matthew Gray (`cutterofstones`) — built for learning and job applications.
+cutterofstones
